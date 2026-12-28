@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="385" viewBox="0 0 720 385" role="img" aria-labelledby="title desc">
+  <title id="title">Multimodal hate speech detection · Average precision</title>
+  <desc id="desc">ResNet-50 and BERT, three-fold out-of-fold predictions for 45,101 posts. Average precision by class, from 0 to 1. Not hate 0.645, Racist 0.616, Sexist 0.514, Homophobic 0.787, Other hate 0.711. Micro-average precision 0.612.</desc>
+  <metadata>https://github.com/BDP-Galaxy/MultiModalHateSpeech/blob/6209b4b377701c27ac314d7048ba5d878c5cd621/results/plots/resnet50_bert_proposed_pr_curve.png</metadata>
+  <defs><linearGradient id="sky" x2="1" y2=".6"><stop stop-color="#0c1030"/><stop offset="1" stop-color="#211b46"/></linearGradient></defs>
+  <rect width="720" height="385" rx="15" fill="url(#sky)"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#f6f4ff">
+    <text x="32" y="54" font-size="32" font-weight="700">Average precision</text>
+    <text x="688" y="52" fill="#75e6ed" font-size="26" font-weight="600" text-anchor="end">Micro AP 0.612</text>
+    <path d="M33 77 H687" stroke="#494474" stroke-width="2"/>
+    <g transform="translate(0 122)"><text x="32" font-size="25">Not hate</text><rect x="213" y="-17" width="366" height="16" fill="#38395c" rx="4"/><rect x="213" y="-17" width="236.070" height="16" fill="#a5b4fc" rx="4"/><text x="688" font-size="25" font-weight="600" text-anchor="end">0.645</text></g>
+    <g transform="translate(0 167)"><text x="32" font-size="25">Racist</text><rect x="213" y="-17" width="366" height="16" fill="#38395c" rx="4"/><rect x="213" y="-17" width="225.456" height="16" fill="#72d6e8" rx="4"/><text x="688" font-size="25" font-weight="600" text-anchor="end">0.616</text></g>
+    <g transform="translate(0 212)"><text x="32" font-size="25">Sexist</text><rect x="213" y="-17" width="366" height="16" fill="#38395c" rx="4"/><rect x="213" y="-17" width="188.124" height="16" fill="#ffad86" rx="4"/><text x="688" font-size="25" font-weight="600" text-anchor="end">0.514</text></g>
+    <g transform="translate(0 257)"><text x="32" font-size="25">Homophobic</text><rect x="213" y="-17" width="366" height="16" fill="#38395c" rx="4"/><rect x="213" y="-17" width="288.042" height="16" fill="#d1abff" rx="4"/><text x="688" font-size="25" font-weight="600" text-anchor="end">0.787</text></g>
+    <g transform="translate(0 302)"><text x="32" font-size="25">Other hate</text><rect x="213" y="-17" width="366" height="16" fill="#38395c" rx="4"/><rect x="213" y="-17" width="260.226" height="16" fill="#94bdff" rx="4"/><text x="688" font-size="25" font-weight="600" text-anchor="end">0.711</text></g>
+    <text x="32" y="356" font-size="22" fill="#c5c8eb">45,101 posts  ·  3-fold out-of-fold predictions</text>
+  </g>
+</svg>

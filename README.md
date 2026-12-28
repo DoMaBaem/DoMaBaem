@@ -22,6 +22,17 @@ I’m **Hye-Young Wang**, an undergraduate studying AI at Hansung University in 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/BDP-Galaxy/MultiModalHateSpeech"><img src="assets/multimodal-hate-speech.jpg" width="100%" alt="BDP Galaxy · Multimodal Hate Speech Detection"></a>
+      <p><a href="https://github.com/BDP-Galaxy/MultiModalHateSpeech"><strong>Multimodal Hate Speech Detection</strong></a></p>
+      Our BDP Galaxy team combined post text, images, and text extracted from images using cross-attention and a learned gate. We tested which words and image regions influenced the model’s predictions.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/BDP-Galaxy/MultiModalHateSpeech/blob/main/results/plots/resnet50_bert_proposed_pr_curve.png"><img src="assets/bdp-average-precision.svg" width="100%" alt="ResNet-50 and BERT achieved a micro-average AP of 0.612 across 45,101 out-of-fold predictions. Open the original precision–recall curves."></a>
+      <p align="center"><a href="https://github.com/BDP-Galaxy/MultiModalHateSpeech/blob/main/notebooks/03_model_training.ipynb">Model</a> · <a href="https://github.com/BDP-Galaxy/MultiModalHateSpeech/blob/main/notebooks/06_xai_faithfulness.ipynb">Grad-CAM &amp; LIME</a> · <a href="https://github.com/BDP-Galaxy/MultiModalHateSpeech/blob/main/notebooks/07_make_plots.ipynb">Evaluation</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/DoMaBaem/Mini-Motif-VL"><img src="https://raw.githubusercontent.com/DoMaBaem/Mini-Motif-VL/main/docs/figures/mini-motif-vl-banner.jpg" width="100%" alt="Mini-Motif-VL project banner"></a>
       <p><a href="https://github.com/DoMaBaem/Mini-Motif-VL"><strong>Mini-Motif-VL</strong></a></p>
       This 180M-parameter Korean–English vision-language model was trained from scratch. It merges 196 image patches into 49 visual tokens.
