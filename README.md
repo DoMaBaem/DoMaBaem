@@ -41,7 +41,7 @@ I’m **Hye-Young Wang**, an undergraduate studying AI at Hansung University in 
     <td width="50%" valign="top">
       <a href="https://github.com/DoMaBaem/boodi-buddy"><img src="https://raw.githubusercontent.com/DoMaBaem/boodi-buddy/main/docs/assets/boodi-banner.png" width="100%" alt="Boodi Buddy project banner"></a>
       <p><a href="https://github.com/DoMaBaem/boodi-buddy"><strong>Boodi Buddy</strong></a></p>
-      I built the Arduino firmware and web dashboard for our three-person team’s virtual pet. Players can feed it by showing food to a camera.
+      In this Tamagotchi-style game, players raise a Hansung University mascot. The mascot regains energy based on how long players walk on campus, as tracked by GPS. I built the Arduino firmware and web dashboard for our three-person team.
     </td>
   </tr>
 </table>
